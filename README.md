@@ -9,3 +9,11 @@
 Search local notes and logs in a browser, even offline.
 
 [Скачать · Download](https://github.com/vlb2149-create/vlb-lens/releases/latest/download/vlb-lens.html)　 /　 [Код · Source](https://github.com/vlb2149-create/vlb-lens)　 /　 [Версии · Releases](https://github.com/vlb2149-create/vlb-lens/releases)
+
+### [VLB Unified Memory](https://github.com/vlb2149-create/vlb-unified-memory)
+
+Локальный поиск по истории диалогов Codex, Antigravity и Hermes с MCP-сервером. Лицензия MIT.
+
+Local conversation search for Codex, Antigravity and Hermes with an MCP server. MIT License.
+
+[Скачать · Download](https://github.com/vlb2149-create/vlb-unified-memory/archive/refs/tags/v0.2.0-beta.zip)　 /　 [Код · Source](https://github.com/vlb2149-create/vlb-unified-memory)　 /　 [Версии · Releases](https://github.com/vlb2149-create/vlb-unified-memory/releases)
