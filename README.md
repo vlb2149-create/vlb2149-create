@@ -17,3 +17,11 @@ Search local notes and logs in a browser, even offline.
 Local conversation search for Codex, Antigravity and Hermes with an MCP server. MIT License.
 
 [Скачать · Download](https://github.com/vlb2149-create/vlb-unified-memory/archive/refs/tags/v0.2.0-beta.zip)　 /　 [Код · Source](https://github.com/vlb2149-create/vlb-unified-memory)　 /　 [Версии · Releases](https://github.com/vlb2149-create/vlb-unified-memory/releases)
+
+### [VLB Fast Batch](https://github.com/vlb2149-create/vlb-fast-batch)
+
+Чтение и поиск по исходникам за один вызов MCP. До 16 операций в пакете. Rust, Windows x64.
+
+Read and search source files in one MCP call. Up to 16 operations per batch. Built in Rust for Windows x64.
+
+[Скачать · Download](https://github.com/vlb2149-create/vlb-fast-batch/releases/latest/download/fast-batch.exe)　 /　 [Код · Source](https://github.com/vlb2149-create/vlb-fast-batch)　 /　 [Версии · Releases](https://github.com/vlb2149-create/vlb-fast-batch/releases)
